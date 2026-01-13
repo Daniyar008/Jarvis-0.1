@@ -1,0 +1,42 @@
+{
+  "привет": {
+    "action": "say",
+    "params": "Привет, сэр. Чем могу помочь?"
+  },
+  "как дела": {
+    "action": "say",
+    "params": "Всё функционирует в штатном режиме, сэр."
+  },
+  "время": {
+    "action": "time",
+    "params": ""
+  },
+  "дата": {
+    "action": "date",
+    "params": ""
+  },
+  "открой яндекс": {
+    "action": "open_url",
+    "params": "https://yandex.ru"
+  },
+  "открой браузер": {
+    "action": "open_url",
+    "params": "https://google.com"
+  },
+  "запусти калькулятор": {
+    "action": "run_program",
+    "params": "calc.exe"
+  },
+  "выключись": {
+    "action": "say",
+    "params": "До свидания, сэр."
+  },
+  "запусти visual studio": {
+    "action": "run_program",
+    "params": "\"C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\""
+  },
+  "открой youtube": {
+    "action": "open_url",
+    "params": "https://www.youtube.com/"
+  }
+}
