@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=F:\My_Projects\Jarvis\venv
+set VIRTUAL_ENV=F:\My_Projects\Jarvis_0\Jarvis-0.1\venv
 
 if not defined PROMPT set PROMPT=$P$G
 

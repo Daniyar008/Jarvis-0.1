@@ -1,11 +1,11 @@
 {
+  "джарвис": {
+    "action": "say",
+    "params": "Да, сэр? Слушаю вас."
+  },
   "привет": {
     "action": "say",
-    "params": "Привет, сэр. Чем могу помочь?"
-  },
-  "как дела": {
-    "action": "say",
-    "params": "Всё функционирует в штатном режиме, сэр."
+    "params": "Добрый вечер, сэр. Джарвис к вашим услугам."
   },
   "время": {
     "action": "time",
@@ -15,9 +15,9 @@
     "action": "date",
     "params": ""
   },
-  "открой яндекс": {
+  "открой youtube": {
     "action": "open_url",
-    "params": "https://yandex.ru"
+    "params": "https://youtube.com"
   },
   "открой браузер": {
     "action": "open_url",
@@ -27,16 +27,48 @@
     "action": "run_program",
     "params": "calc.exe"
   },
+  "запусти блокнот": {
+    "action": "run_program",
+    "params": "notepad.exe"
+  },
   "выключись": {
     "action": "say",
-    "params": "До свидания, сэр."
+    "params": "До свидания, сэр. Выключаюсь."
   },
-  "запусти visual studio": {
-    "action": "run_program",
-    "params": "\"C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\""
+  "спасибо": {
+    "action": "say",
+    "params": "Всегда к вашим услугам, сэр."
   },
-  "открой youtube": {
-    "action": "open_url",
-    "params": "https://www.youtube.com/"
+  "тест": {
+    "action": "say",
+    "params": "Тест пройден успешно. Все системы работают."
+  },
+  "список команд": {
+    "action": "say",
+    "params": "Доступные команды: привет, время, дата, открой ютуб, открой браузер, запусти калькулятор, тест, спасибо."
+  },
+  "смени голос": {
+    "action": "list_voices",
+    "params": ""
+  },
+  "голос ирина": {
+    "action": "set_voice",
+    "params": "Ирина"
+  },
+  "голос павел": {
+    "action": "set_voice",
+    "params": "Павел"
+  },
+  "голос давид": {
+    "action": "set_voice",
+    "params": "David"
+  },
+  "английский голос": {
+    "action": "set_voice",
+    "params": "David"
+  },
+  "русский голос": {
+    "action": "set_voice",
+    "params": "Ирина"
   }
 }

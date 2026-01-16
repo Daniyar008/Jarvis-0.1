@@ -1,0 +1,30 @@
+{
+  "jarvis": {
+    "action": "say",
+    "params": "Yes, sir? I'm listening."
+  },
+  "hello": {
+    "action": "say",
+    "params": "Good evening, sir. J.A.R.V.I.S. at your service."
+  },
+  "time": {
+    "action": "time",
+    "params": ""
+  },
+  "open youtube": {
+    "action": "open_url",
+    "params": "https://youtube.com"
+  },
+  "launch calculator": {
+    "action": "run_program",
+    "params": "calc.exe"
+  },
+  "thank you": {
+    "action": "say",
+    "params": "You're welcome, sir. Always at your service."
+  },
+  "change language": {
+    "action": "change_language",
+    "params": "ru"
+  }
+}

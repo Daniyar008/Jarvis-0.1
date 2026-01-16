@@ -1,0 +1,38 @@
+{
+  "джарвис": {
+    "action": "say",
+    "params": "Да, сэр? Слушаю вас."
+  },
+  "привет": {
+    "action": "say",
+    "params": "Добрый вечер, сэр. Джарвис к вашим услугам."
+  },
+  "время": {
+    "action": "time",
+    "params": ""
+  },
+  "дата": {
+    "action": "date",
+    "params": ""
+  },
+  "открой youtube": {
+    "action": "open_url",
+    "params": "https://youtube.com"
+  },
+  "открой браузер": {
+    "action": "open_url",
+    "params": "https://google.com"
+  },
+  "запусти калькулятор": {
+    "action": "run_program",
+    "params": "calc.exe"
+  },
+  "спасибо": {
+    "action": "say",
+    "params": "Всегда к вашим услугам, сэр."
+  },
+  "смени язык": {
+    "action": "change_language",
+    "params": "en"
+  }
+}

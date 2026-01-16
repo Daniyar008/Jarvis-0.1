@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="F:\My_Projects\Jarvis\venv"
+VIRTUAL_ENV="F:\My_Projects\Jarvis_0\Jarvis-0.1\venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

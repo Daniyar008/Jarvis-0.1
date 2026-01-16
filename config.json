@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "language": "ru",
+    "activation_sensitivity": 0.8,
+    "default_voice": "Ирина",
+    "hotkeys": {
+      "start_listening": "Ctrl+J",
+      "stop_listening": "Ctrl+K",
+      "voice_window": "Ctrl+V"
+    },
+    "audio": {
+      "volume": 0.9,
+      "rate": 160
+    }
+  },
+  "custom_commands": {}
+}
