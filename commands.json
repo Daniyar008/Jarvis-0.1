@@ -15,25 +15,17 @@
     "action": "date",
     "params": ""
   },
-  "открой youtube": {
-    "action": "open_url",
-    "params": "https://youtube.com"
-  },
   "открой браузер": {
     "action": "open_url",
     "params": "https://google.com"
   },
+  "открой youtube": {
+    "action": "open_url",
+    "params": "https://youtube.com"
+  },
   "запусти калькулятор": {
     "action": "run_program",
     "params": "calc.exe"
-  },
-  "запусти блокнот": {
-    "action": "run_program",
-    "params": "notepad.exe"
-  },
-  "выключись": {
-    "action": "say",
-    "params": "До свидания, сэр. Выключаюсь."
   },
   "спасибо": {
     "action": "say",
@@ -41,34 +33,34 @@
   },
   "тест": {
     "action": "say",
-    "params": "Тест пройден успешно. Все системы работают."
-  },
-  "список команд": {
-    "action": "say",
-    "params": "Доступные команды: привет, время, дата, открой ютуб, открой браузер, запусти калькулятор, тест, спасибо."
+    "params": "Тест пройден успешно, сэр."
   },
   "смени голос": {
-    "action": "list_voices",
+    "action": "open_voice_window",
     "params": ""
   },
-  "голос ирина": {
-    "action": "set_voice",
-    "params": "Ирина"
+  "английский язык": {
+    "action": "change_language",
+    "params": "en"
   },
-  "голос павел": {
-    "action": "set_voice",
-    "params": "Павел"
+  "русский язык": {
+    "action": "change_language",
+    "params": "ru"
   },
-  "голос давид": {
-    "action": "set_voice",
-    "params": "David"
+  "громче": {
+    "action": "volume_up",
+    "params": ""
   },
-  "английский голос": {
-    "action": "set_voice",
-    "params": "David"
+  "тише": {
+    "action": "volume_down",
+    "params": ""
   },
-  "русский голос": {
-    "action": "set_voice",
-    "params": "Ирина"
+  "кликни мышью": {
+    "action": "mouse_click",
+    "params": ""
+  },
+  "сделай скриншот": {
+    "action": "take_screenshot",
+    "params": ""
   }
 }
